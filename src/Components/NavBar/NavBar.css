@@ -1,0 +1,139 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.logo {
+    width: 150px;
+    height: 90px;
+    border-radius: 40px;
+}
+
+.logo-img {
+    display: flex;
+    justify-content: center;
+}
+
+.NavBar {
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    padding: 10px 90px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: transparent;
+    border-bottom-right-radius: 15px;
+    border-bottom-left-radius: 15px;
+    transition: all 0.3s ease;
+}
+
+.NavBar.scrolled {
+    background-color: black;
+}
+
+.NavBar.scrolled a {
+    color: white;
+}
+
+/* Desktop links */
+.links ul {
+    list-style: none;
+    display: flex;
+    flex-direction: row;
+    gap: 50px;
+}
+
+.links ul li a {
+    text-decoration: none;
+    font-size: 23px;
+    font-weight: 600;
+    color: #bf0606;
+}
+
+/* Hamburger button — hidden on desktop */
+.hamburger {
+    display: none;
+    flex-direction: column;
+    justify-content: space-between;
+    width: 30px;
+    height: 22px;
+    background: transparent;
+    border: none;
+    cursor: pointer;
+    padding: 0;
+    z-index: 1100;
+}
+
+.hamburger span {
+    display: block;
+    height: 3px;
+    width: 100%;
+    background-color: #bf0606;
+    border-radius: 3px;
+    transition: all 0.3s ease;
+}
+
+.NavBar.scrolled .hamburger span {
+    background-color: white;
+}
+
+/* Animate hamburger → X */
+.hamburger.open span:nth-child(1) {
+    transform: translateY(9.5px) rotate(45deg);
+}
+
+.hamburger.open span:nth-child(2) {
+    opacity: 0;
+}
+
+.hamburger.open span:nth-child(3) {
+    transform: translateY(-9.5px) rotate(-45deg);
+}
+
+/* Tablet */
+@media (max-width: 768px) {
+    .hamburger {
+        display: flex;
+    }
+
+    .links {
+        display: none;
+        position: absolute;
+        top: 100%;
+        left: 0;
+        width: 100%;
+        background-color: black;
+        padding: 20px 0;
+        border-bottom-left-radius: 15px;
+        border-bottom-right-radius: 15px;
+    }
+
+    .links.open {
+        display: block;
+    }
+
+    .links ul {
+        flex-direction: column;
+        align-items: center;
+        gap: 20px;
+    }
+
+    .links ul li a {
+        font-size: 20px;
+        color: white;
+    }
+}
+
+/* Mobile */
+@media (max-width: 480px) {
+    .logo {
+        width: 100px;
+        height: 60px;
+    }
+
+    .links ul li a {
+        font-size: 18px;
+    }
+}

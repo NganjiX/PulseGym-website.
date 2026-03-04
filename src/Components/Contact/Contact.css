@@ -1,0 +1,253 @@
+/* ── Hero banner ── */
+.head {
+    background-image: url(../../Materials/istockphoto-1457500913-612x612.jpg);
+    color: white;
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    padding: 100px 40px;
+    text-align: center;
+    gap: 16px;
+}
+
+.head h1 {
+    font-size: clamp(1.8rem, 4vw, 2.8rem);
+}
+
+.head p {
+    font-size: clamp(0.95rem, 2vw, 1.1rem);
+    max-width: 700px;
+}
+
+/* ── Outer layout ── */
+.contact-container {
+    display: flex;
+    flex-direction: row;
+    align-items: flex-start;
+    gap: 40px;
+    padding: 60px 40px;
+    max-width: 1400px;
+    margin: 0 auto;
+}
+
+/* ── Left info panel ── */
+.left {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    gap: 28px;
+    min-width: 260px;
+}
+
+.headl {
+    font-size: clamp(1.2rem, 2.5vw, 1.6rem);
+    color: #bf0606;
+    line-height: 1.3;
+}
+
+.info-item {
+    display: flex;
+    align-items: flex-start;
+    gap: 12px;
+}
+
+.info-item .check-icon,
+.info-item .emoji {
+    font-size: 1.3rem;
+    color: #bf0606;
+    margin-top: 2px;
+    flex-shrink: 0;
+}
+
+.info-item div {
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+}
+
+.info-item span {
+    font-weight: 700;
+    font-family: cursive;
+    font-size: 1rem;
+}
+
+.info-item p {
+    font-size: 0.95rem;
+    color: #444;
+    line-height: 1.5;
+}
+
+/* ── Right panel (images + form) ── */
+.right {
+    flex: 2;
+    display: flex;
+    flex-direction: row;
+    align-items: flex-end;
+    gap: 0;
+}
+
+.sec img,
+.img img {
+    width: 120px;
+    object-fit: contain;
+    display: block;
+}
+
+.sec {
+    display: flex;
+    align-items: flex-end;
+}
+
+.img {
+    display: flex;
+    align-items: flex-end;
+    justify-content: flex-end;
+}
+
+/* ── Form ── */
+.realf {
+    flex: 1;
+    display: flex;
+    justify-content: center;
+}
+
+.form {
+    display: flex;
+    flex-direction: column;
+    background-color: rgb(238, 237, 237);
+    padding: 30px;
+    gap: 10px;
+    border-radius: 15px;
+    width: 100%;
+}
+
+.headf {
+    font-size: clamp(1.2rem, 2.5vw, 1.5rem);
+    text-align: center;
+    margin-bottom: 8px;
+}
+
+.row {
+    display: flex;
+    gap: 20px;
+}
+
+.group {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+}
+
+.right label {
+    font-size: 15px;
+    font-weight: 600;
+}
+
+.right input,
+.right select,
+.right textarea {
+    background-color: white;
+    border: 1px solid #ddd;
+    border-radius: 5px;
+    font-size: 13px;
+    color: black;
+    padding: 8px 10px;
+    width: 100%;
+    box-sizing: border-box;
+    transition: border 0.2s ease;
+}
+
+.right input:focus,
+.right select:focus,
+.right textarea:focus {
+    outline: none;
+    border-color: #bf0606;
+}
+
+.right textarea {
+    resize: vertical;
+}
+
+.right button {
+    background-color: #bf0606;
+    color: white;
+    font-weight: 600;
+    cursor: pointer;
+    padding: 12px;
+    border-radius: 10px;
+    border: 1px solid #bf0606;
+    font-size: 15px;
+    transition: all 0.3s ease;
+    margin-top: 6px;
+}
+
+.right button:hover {
+    background-color: white;
+    color: #bf0606;
+    box-shadow: 2px 5px 25px #bf0606;
+}
+
+/* ── Tablet ── */
+@media (max-width: 1024px) {
+    .contact-container {
+        flex-direction: column;
+        padding: 40px 30px;
+    }
+
+    .left {
+        width: 100%;
+    }
+
+    .right {
+        width: 100%;
+    }
+
+    .sec img,
+    .img img {
+        width: 90px;
+    }
+}
+
+/* ── Mobile ── */
+@media (max-width: 640px) {
+    .head {
+        padding: 60px 20px;
+    }
+
+    .contact-container {
+        padding: 30px 16px;
+    }
+
+    /* Hide decorative images on small screens */
+    .sec,
+    .img {
+        display: none;
+    }
+
+    .right {
+        flex-direction: column;
+    }
+
+    .realf {
+        width: 100%;
+    }
+
+    .form {
+        padding: 20px 16px;
+    }
+
+    /* Stack name/email rows on mobile */
+    .row {
+        flex-direction: column;
+        gap: 10px;
+    }
+
+    .right input {
+        width: 100%;
+    }
+}

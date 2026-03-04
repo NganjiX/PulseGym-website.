@@ -1,0 +1,180 @@
+.footer {
+    width: 100%;
+}
+
+.cov {
+    width: 100%;
+    box-sizing: border-box;
+    padding: 55px 80px 40px;
+    background-color: #1a1a1a;
+    border-top-left-radius: 45px;
+    border-top-right-radius: 45px;
+    display: flex;
+    flex-direction: column;
+    gap: 50px;
+}
+
+/* ── Top row: 4 columns ── */
+.cov1 {
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+    gap: 40px;
+    justify-content: space-between;
+}
+
+/* ── Brand + social ── */
+.first {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    min-width: 180px;
+}
+
+.logo-footer {
+    width: 150px;
+    height: 90px;
+    border-radius: 20px;
+    object-fit: cover;
+}
+
+.social-links ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.social-links ul li a {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    text-decoration: none;
+    color: #ccc;
+    font-weight: 600;
+    font-size: 0.95rem;
+    transition: color 0.3s ease;
+}
+
+.social-links ul li a:hover {
+    color: #bf0606;
+}
+
+.social-icon {
+    font-size: 1rem;
+    flex-shrink: 0;
+}
+
+/* ── Quick Links / Support / Contact columns ── */
+.second,
+.third,
+.fourth {
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+    min-width: 130px;
+}
+
+.second h4,
+.third h4,
+.fourth h4 {
+    color: #bf0606;
+    font-weight: 700;
+    font-size: 1rem;
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+}
+
+.second ul,
+.third ul,
+.fourth ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.second ul li a,
+.third ul li a {
+    text-decoration: none;
+    color: #ccc;
+    font-size: 0.95rem;
+    transition: color 0.3s ease;
+}
+
+.second ul li a:hover,
+.third ul li a:hover {
+    color: #bf0606;
+}
+
+.fourth ul li {
+    color: #ccc;
+    font-size: 0.95rem;
+    font-weight: 500;
+}
+
+/* ── Bottom bar ── */
+.cov2 {
+    border-top: 1px solid #333;
+    padding-top: 24px;
+    display: flex;
+    justify-content: center;
+}
+
+.footer-bottom {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+    width: 100%;
+    gap: 10px;
+    flex-wrap: wrap;
+}
+
+.footer-bottom p {
+    color: #888;
+    font-size: 0.9rem;
+}
+
+/* ── Tablet: 2×2 grid ── */
+@media (max-width: 900px) {
+    .cov {
+        padding: 40px 40px 30px;
+    }
+
+    .cov1 {
+        display: grid;
+        grid-template-columns: repeat(2, 1fr);
+        gap: 36px;
+    }
+}
+
+/* ── Mobile: single column ── */
+@media (max-width: 560px) {
+    .cov {
+        padding: 36px 24px 28px;
+        border-top-left-radius: 25px;
+        border-top-right-radius: 25px;
+        gap: 32px;
+    }
+
+    .cov1 {
+        grid-template-columns: 1fr;
+        gap: 28px;
+    }
+
+    .logo-footer {
+        width: 120px;
+        height: 70px;
+    }
+
+    .footer-bottom {
+        flex-direction: column;
+        align-items: center;
+        text-align: center;
+    }
+}

@@ -1,0 +1,120 @@
+.Services {
+    padding: 60px 20px;
+}
+
+.Services h2 {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: clamp(1.5rem, 3vw, 2rem);
+    margin-bottom: 10px;
+}
+
+.explanation {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: clamp(0.95rem, 2vw, 1.1rem);
+    color: #555;
+    margin-bottom: 10px;
+}
+
+.services_control {
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+    flex-wrap: wrap;
+    gap: 30px;
+    padding: 40px 20px;
+}
+
+/* Card */
+.services-card {
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+    width: 290px;
+    height: auto;
+    box-sizing: border-box;
+    padding: 20px;
+    border-radius: 10px;
+    background-color: rgb(230, 227, 227);
+    transition: all 0.3s ease;
+}
+
+.services-card:hover {
+    background-color: rgb(249, 244, 244);
+    box-shadow: 2px 2px 20px #c91e1e;
+}
+
+.services-card img {
+    width: 100%;
+    height: 150px;
+    object-fit: cover;
+    border-radius: 8px;
+    margin-bottom: 10px;
+}
+
+.services-icon {
+    font-size: 2.5em;
+    margin-bottom: 10px;
+    color: #bf0606;
+}
+
+.services-card h3 {
+    margin-bottom: 10px;
+    font-size: 1.2em;
+    text-align: center;
+}
+
+.services-card p {
+    font-size: 1rem;
+    text-align: center;
+}
+
+.services-card button {
+    padding: 8px 20px;
+    margin-top: 14px;
+    border: none;
+    background-color: #bf0606;
+    color: white;
+    cursor: pointer;
+    border-radius: 5px;
+    font-size: 0.95rem;
+    transition: background-color 0.3s ease;
+}
+
+.services-card button:hover {
+    background-color: #9a0404;
+}
+
+/* Tablet — 2 columns */
+@media (max-width: 768px) {
+    .services_control {
+        gap: 20px;
+        padding: 30px 16px;
+    }
+
+    .services-card {
+        width: calc(50% - 20px);
+        min-width: 200px;
+    }
+}
+
+/* Mobile — 1 column */
+@media (max-width: 480px) {
+    .services_control {
+        flex-direction: column;
+        align-items: center;
+        padding: 20px 16px;
+    }
+
+    .services-card {
+        width: 100%;
+        max-width: 360px;
+    }
+
+    .services-icon {
+        font-size: 2em;
+    }
+}
